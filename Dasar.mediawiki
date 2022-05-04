@@ -26,7 +26,18 @@ cek isi syntax table
 edit table tanpa delete
 
  alter table barang 
- add column deskripsi text; //tambah
+ add column deskripsi text;  //TAMBAH
+
+edit table tanpa delete
+
+ alter table barang 
+ add column salah text;
+
+edit table tanpa delete
+
+ alter table barang 
+ drop column salah         //HAPUS
+
 
 cek isi table 
  
