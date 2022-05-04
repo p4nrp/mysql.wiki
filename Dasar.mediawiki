@@ -38,14 +38,14 @@ edit table tanpa delete(HAPUS)
  alter table barang 
  drop column salah  ;       
 
-edit table tanpa delete
+edit table tanpa delete(PINDAH TERTENTU)
 
  alter table barang 
  modify nama varchar(200) after deskripsi;
      
 edit table tanpa delete
 
- alter table barang 
+ alter table barang (PINDAH KE AWAL)
  modify nama varchar(200) first;        
 
 cek isi table 
