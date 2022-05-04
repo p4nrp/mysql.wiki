@@ -47,4 +47,7 @@ edit table tanpa delete(PINDAH URUTAN AWAL)
 
  alter table barang modify nama varchar(200) first;
 
-edit table tanpa delete(PINDAH URUTAN AWAL)
+edit table tanpa delete(DEKLARASI NOT NULL)
+
+ alter table barang modify id int not null;
+
