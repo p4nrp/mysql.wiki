@@ -38,27 +38,6 @@ edit table tanpa delete(HAPUS)
  alter table barang 
  drop column salah  ;       
 
-PINDAH URUTAN TERTENTU
+edit table tanpa delete(PINDAH URUTAN TERTENTU)
 
- alter table barang 
- modify nama varchar(200) after deskripsi;
-     
-edit table tanpa delete(PINDAH KE AWAL)
-
- alter table barang 
- modify nama varchar(200) first;        
-
-cek isi table 
- 
- desc barang;
-
-
-
-
-
-
-
-
-
-
- 
+ alter table varchar(200) after deskripsi;
