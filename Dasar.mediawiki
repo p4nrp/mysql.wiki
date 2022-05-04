@@ -23,20 +23,20 @@ cek isi syntax table
 
  show create table barang;
 
-edit table tanpa delete
+edit table tanpa delete(TAMBAH)
 
  alter table barang 
- add column deskripsi text;  //TAMBAH
+ add column deskripsi text;  
 
 edit table tanpa delete
 
  alter table barang 
  add column salah text;
 
-edit table tanpa delete
+edit table tanpa delete(HAPUS)
 
  alter table barang 
- drop column salah         HAPUS
+ drop column salah  ;       
 
 edit table tanpa delete
 
