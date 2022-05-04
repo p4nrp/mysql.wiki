@@ -38,7 +38,7 @@ edit table tanpa delete(HAPUS)
  alter table barang 
  drop column salah  ;       
 
-edit table tanpa delete(PINDAH TERTENTU)
+PINDAH URUTAN TERTENTU
 
  alter table barang 
  modify nama varchar(200) after deskripsi;
