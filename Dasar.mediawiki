@@ -1,0 +1,19 @@
+Buat database baru
+
+ create database tes;
+
+cek
+ 
+ show databases;
+
+masuk database tes
+
+ use tes
+
+buat table 
+
+ create table barang ( kode INT, nama VARCHAR(100),
+ harga INT, jumlah INT ) ENGINE = innodb;
+
+
+ 
