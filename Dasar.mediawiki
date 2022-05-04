@@ -40,4 +40,9 @@ edit table tanpa delete(HAPUS)
 
 edit table tanpa delete(PINDAH URUTAN TERTENTU)
 
- alter table varchar(200) after deskripsi;
+ alter table barang modify nama varchar(200)  
+ after deskripsi;
+
+edit table tanpa delete(PINDAH URUTAN AWAL)
+
+ alter table barang modify nama varchar(200) first;
