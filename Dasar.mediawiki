@@ -41,7 +41,7 @@ edit table tanpa delete
 edit table tanpa delete
 
  alter table barang 
- modify nama varchar(200) after deskripsi; //pindah
+ modify nama varchar(200) after deskripsi;
      
 edit table tanpa delete
 
