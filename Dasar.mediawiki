@@ -36,7 +36,7 @@ edit table tanpa delete
 edit table tanpa delete
 
  alter table barang 
- drop column salah         //HAPUS
+ drop column salah         HAPUS
 
 edit table tanpa delete
 
@@ -47,9 +47,6 @@ edit table tanpa delete
 
  alter table barang 
  modify nama varchar(200) first;        
- 
- //PINDAH URUTAN ATAS
-
 
 cek isi table 
  
