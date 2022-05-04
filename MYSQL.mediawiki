@@ -2,9 +2,3 @@
 ==Pranala Menarik==
 
 * [[Dasar]]
-* [[Konsep Proxy]]
-* [[Instalasi Proxy Server di Belakang Modem]]
-* [[Meredirect Port & Transparant Proxy]]
-* http://catatanfaish.wordpress.com/2011/03/13/membuat-proxy-dengan-lusca-head/
-
-[[Category: Linux]]
