@@ -15,5 +15,30 @@ buat table
  create table barang ( kode INT, nama VARCHAR(100),
  harga INT, jumlah INT ) ENGINE = innodb;
 
+cek isi table 
+ 
+ desc barang;
+
+cek isi syntax table 
+
+ show create table barang;
+
+edit table tanpa delete
+
+ alter table barang 
+ add column deskripsi text; //tambah
+
+cek isi table 
+ 
+ desc barang;
+
+
+
+
+
+
+
+
+
 
  
