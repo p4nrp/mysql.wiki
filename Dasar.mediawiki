@@ -51,3 +51,12 @@ edit table tanpa delete(DEKLARASI NOT NULL)
 
  alter table barang modify id int not null;
 
+
+
+
+
+==Pranala Menarik==
+
+* [[Input Manual]]
+
+
