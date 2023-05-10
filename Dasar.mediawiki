@@ -51,6 +51,11 @@ edit table tanpa delete(DEKLARASI NOT NULL)
 
  alter table barang modify id int not null;
 
+edit table tipe data tanpa delete(Ubah tipe data column)
+
+ alter table mahasiswa2 modify npm varchar(100);
+
+
 
 
 
